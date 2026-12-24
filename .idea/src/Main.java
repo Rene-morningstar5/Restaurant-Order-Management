@@ -12,7 +12,6 @@ public class Main {
         Order o1 = new Order(person1, d1.getName());
         Order o2 = new Order(person2, d2.getName());
 
-        // Меняем данные уже созданных объектов через сеттеры
         d1.setPrice("12$");
         r2.setAddress("Astana Ave 15");
         o2.setCustomer("Amina");
